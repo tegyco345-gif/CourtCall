@@ -1,0 +1,11 @@
+{
+  "title": "CourtCall — Badminton Dispute Resolver",
+  "description": "Resolve badminton disputes with quick BWF-based rulings, offline rule search, and court-side references for players and officials.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
